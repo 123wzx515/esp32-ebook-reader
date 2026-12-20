@@ -1,0 +1,53 @@
+# ---- æ„å»ºäº§ç‰© / ä¾èµ– (ä½“ç§¯å¤§, ä¸è¯¥è¿›ä»“åº“) ----
+.build/
+.espressif/
+.tmp/
+tmp88lt5ivv/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+tools/esptool/
+tools/py/
+
+# ---- å›ºä»¶äºŒè¿›åˆ¶ ----
+firmware/
+*.bin
+
+# ---- ä¸´æ—¶/å¤‡ä»½ ----
+backup-board/
+*.orig.py
+
+# ---- Python ç¼“å­˜ ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- ç¼–è¾‘å™¨ ----
+.vscode/
+.idea/
+*.swp
+
+# ---- ç³»ç»Ÿ ----
+Thumbs.db
+.DS_Store
+
+# ---- ä¸ªäººéšç§: å« Wi-Fi å‡­æ®çš„ä¸´æ—¶è„šæœ¬ ----
+# (å·²ç»æ”¹æˆå ä½ç¬¦äº†, è¿™é‡Œåªé˜²ä»¥åè¯¯åŠ )
+_check/secret*.py
+
+# ---- Node ÒÀÀµ ----
+node_modules/
+package-lock.json
+
+# ---- ¿ª·¢ÆÚ¼ì²é½Å±¾/ÁÙÊ±µ÷ÊÔÎÄ¼ş ----
+_check/
+
+# ---- DSH ²å¼şÉú³ÉµÄÎÄ¼ş ----
+/docs/agents/
+# ---- ÁíÒ»¸öÏîÄ¿ (UNIHIKER °å×Ó) ----
+/unihiker/
+# ---- DSH ÄÚ²¿ÎÄµµ ----
+.docs/
+
+# ---- DSH AI ²å¼ş (Óëµç×ÓÊéÏîÄ¿ÎŞ¹Ø) ----
+/dsh-plugin-esp32/
